@@ -13,8 +13,8 @@ I spent 10+ years running HR operations, payroll and compliance for regulated, m
 | **Aethon ERP (Chile)** — private, in production | TypeScript · Supabase | Modular Chilean payroll SaaS: liquidaciones, Previred, LRE by statute. |
 | **Aethon CRM** — private | Next.js 15 · Supabase · Claude · Resend | Outreach CRM with proposal hub and multi-step sequences. |
 | **Legal scraper (Chile)** — private | TypeScript | Jurisprudence search across DT, Contraloría, BCN, PJUD. |
-| [**people-ops-automations**](https://github.com/franciscomorenocpo/people-ops-automations) | n8n · Claude API · Google Workspace | Unattended workflows: daily AI-powered sourcing, two-way Sheet sync, idempotent Drive operations. |
-| [**DASHBOARD-AETHON**](https://github.com/franciscomorenocpo/DASHBOARD-AETHON) | HTML · CSS | Aethon design system: brand, UI kits and landing assets. |
+| [**people-ops-automations**](https://github.com/franciscomorenosys/people-ops-automations) | n8n · Claude API · Google Workspace | Unattended workflows: daily AI-powered sourcing, two-way Sheet sync, idempotent Drive operations. |
+| [**DASHBOARD-AETHON**](https://github.com/franciscomorenosys/DASHBOARD-AETHON) | HTML · CSS | Aethon design system: brand, UI kits and landing assets. |
 
 Private repos are product code; happy to walk through architecture and demos on a call.
 
