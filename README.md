@@ -9,11 +9,13 @@ I spent 10+ years running HR operations, payroll and compliance for regulated, m
 
 | Project | Stack | What it does |
 |---|---|---|
-| **Aethon ERP (MX)** — private | Next.js · TypeScript · Supabase · Claude | Cloud-native, multi-tenant ERP for Mexican companies: payroll engine, CFDI 4.0, IMSS / INFONAVIT / ISN compliance, AI copilot. |
+| [**hr-data-pipeline**](https://github.com/franciscomorenosys/hr-data-pipeline) | Python · pandas · SQL (SQLite) · openpyxl · Plotly · pytest | Multi-source People-data ETL: Excel/CSV/SQLite → clean → LEFT JOIN (pandas and SQL) → validation rules → formatted Excel report + interactive dashboard (headcount, turnover, tenure, payroll variance, compliance alerts). |
+| [**n8n-executive-reporting**](https://github.com/franciscomorenosys/n8n-executive-reporting) | n8n · Python/SQL · Google Sheets · Claude API · Slack · Chart.js | Unattended daily pipeline: HR Excel in Drive → KPIs → Google Sheets → Claude executive summary → Slack → live dashboard for leadership. |
+| [**people-ops-automations**](https://github.com/franciscomorenosys/people-ops-automations) | n8n · Claude API · Google Workspace | Production workflows I run: AI-powered daily sourcing, two-way Sheet sync, idempotent Drive operations. |
+| [**aethon-crm-showcase**](https://github.com/franciscomorenosys/aethon-crm-showcase) | Next.js 15 · Supabase · Claude · Resend · Puppeteer | AI-powered outreach & proposal engine: lead scoring, one-click branded proposal + PDF, multi-step email sequences with tracking. Source-available snapshot. |
+| [**legalaethon-showcase**](https://github.com/franciscomorenosys/legalaethon-showcase) | Next.js · Supabase · vector search · Claude · Python/Apify scrapers | Chilean legal-intelligence SaaS: scrapes DT/CGR/BCN/PJUD, semantic search, AI assistant, contract generator. Source-available snapshot. |
+| **Aethon ERP (MX)** — private | Next.js · TypeScript · Supabase · Claude | Multi-tenant ERP for Mexican companies: payroll engine, CFDI 4.0, IMSS / INFONAVIT / ISN compliance, AI copilot. |
 | **Aethon ERP (Chile)** — private, in production | TypeScript · Supabase | Modular Chilean payroll SaaS: liquidaciones, Previred, LRE by statute. |
-| **Aethon CRM** — private | Next.js 15 · Supabase · Claude · Resend | Outreach CRM with proposal hub and multi-step sequences. |
-| **Legal scraper (Chile)** — private | TypeScript | Jurisprudence search across DT, Contraloría, BCN, PJUD. |
-| [**people-ops-automations**](https://github.com/franciscomorenosys/people-ops-automations) | n8n · Claude API · Google Workspace | Unattended workflows: daily AI-powered sourcing, two-way Sheet sync, idempotent Drive operations. |
 | [**DASHBOARD-AETHON**](https://github.com/franciscomorenosys/DASHBOARD-AETHON) | HTML · CSS | Aethon design system: brand, UI kits and landing assets. |
 
 Private repos are product code; happy to walk through architecture and demos on a call.
